@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - MediCare Hospital Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>MEDICARE</h2>
+                <p>Hospital System</p>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="/dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="/patients.html">Patients</a></li>
+                <li><a href="/doctors.html">Doctors</a></li>
+                <li><a href="/departments.html">Departments</a></li>
+                <li><a href="/appointments.html">Appointments</a></li>
+                <li><a href="/admissions.html">Admissions</a></li>
+                <li><a href="/medical-records.html">Medical Records</a></li>
+                <li><a href="/prescriptions.html">Prescriptions</a></li>
+                <li><a href="/laboratory.html">Laboratory</a></li>
+                <li><a href="/billing.html">Billing</a></li>
+                <li><a href="/reports.html">Reports</a></li>
+                <li><a href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Dashboard</h2>
+                <div class="user-info">
+                    <span id="userNameDisplay">Welcome, User</span>
+                </div>
+            </header>
+
+            <div class="content-area">
+                <!-- KPI Cards -->
+                <div class="dashboard-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                    
+                    <div class="card" style="background: var(--card-bg); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                        <h4 class="text-secondary mb-2">Total Patients</h4>
+                        <h2 class="text-primary" id="kpiPatients">-</h2>
+                    </div>
+                    
+                    <div class="card" style="background: var(--card-bg); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                        <h4 class="text-secondary mb-2">Today's Appointments</h4>
+                        <h2 class="text-primary" id="kpiAppointments">-</h2>
+                    </div>
+                    
+                    <div class="card" style="background: var(--card-bg); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                        <h4 class="text-secondary mb-2">Available Doctors</h4>
+                        <h2 class="text-primary" id="kpiDoctors">-</h2>
+                    </div>
+                    
+                    <div class="card" style="background: var(--card-bg); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                        <h4 class="text-secondary mb-2">Active Admissions</h4>
+                        <h2 class="text-primary" id="kpiAdmissions">-</h2>
+                    </div>
+                    
+                    <div class="card" style="background: var(--card-bg); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                        <h4 class="text-secondary mb-2">Pending Lab Tests</h4>
+                        <h2 class="text-primary" id="kpiLabs">-</h2>
+                    </div>
+                    
+                    <div class="card" style="background: var(--card-bg); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                        <h4 class="text-secondary mb-2">Today's Revenue</h4>
+                        <h2 class="text-success" id="kpiRevenue">-</h2>
+                    </div>
+                    
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/dashboard.js"></script>
+</body>
+</html>
